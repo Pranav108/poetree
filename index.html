@@ -7,9 +7,16 @@
     <meta name="description" content="Poetree is a quiet home for poems. Discover poets, read in a space that feels like yours, and save the words you love.">
     <title>Poetree — Poems for Every Heart</title>
     <link rel="icon" type="image/png" href="assets/favicon.png">
+    <meta property="og:title" content="Poetree — Poems for Every Heart">
+    <meta property="og:description" content="A quiet home for Hindi, Bhojpuri and English poetry. Discover poets, read slowly, and keep the poems you love.">
+    <meta property="og:image" content="assets/poetree-art.webp">
+    <meta property="og:type" content="website">
     <link rel="preload" as="image" href="assets/poetree-art.webp">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap">
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script src="script.js?v=3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -22,6 +29,8 @@
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#experience">The experience</a>
+          <a href="#poem">A poem</a>
+          <a href="#poets">Poets</a>
           <a href="#inside-the-app">Inside the app</a>
           <a class="nav-cta" href="https://apps.apple.com/in/app/poetree-poems-poetry/id6829420979">App Store <span aria-hidden="true">↗</span></a>
         </nav>
@@ -34,6 +43,7 @@
           <div class="hero-copy">
             <p class="eyebrow"><span class="eyebrow-line"></span> Poems for every heart</p>
             <h1 id="hero-title">Let a poem <em>find you.</em></h1>
+            <p class="hero-hindi" lang="hi">एक कविता, जो आपको ढूँढ ले।</p>
             <p class="hero-description">A quieter place to discover poets, settle into their words, and keep the poems that stay with you.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://apps.apple.com/in/app/poetree-poems-poetry/id6829420979">Download on the App Store <span aria-hidden="true">↗</span></a>
@@ -52,6 +62,15 @@
         <a class="scroll-cue" href="#experience" aria-label="Scroll to the Poetree experience"><span></span> Scroll to explore</a>
       </section>
 
+      <section class="stats" aria-label="Poetree in numbers">
+        <div class="shell stats-inner">
+          <div class="stat"><strong>32,000+</strong><span>poems to read</span></div>
+          <div class="stat"><strong>430+</strong><span>poets, old and new</span></div>
+          <div class="stat"><strong>3</strong><span>languages: Hindi, Bhojpuri, English</span></div>
+          <div class="stat"><strong>Light &amp; dark</strong><span>reading, your way</span></div>
+        </div>
+      </section>
+
       <section class="intro section-pad" id="experience" aria-labelledby="intro-title">
         <div class="shell">
           <div class="section-heading intro-heading" data-reveal>
@@ -62,19 +81,19 @@
           <div class="feature-grid">
             <article class="feature" data-reveal>
               <span class="feature-number">01</span>
-              <div class="feature-symbol" aria-hidden="true">✺</div>
+              <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M40 6C26 9 15 19 9 38c6-8 13-14 22-18M40 6c-3 8-8 15-16 20M40 6c0 0-1 9-6 14"/><path d="M9 38l-3 5"/></svg>
               <h3>Discover a voice</h3>
               <p>Browse poets and follow the lines that catch your eye.</p>
             </article>
             <article class="feature" data-reveal>
               <span class="feature-number">02</span>
-              <div class="feature-symbol feature-symbol-leaf" aria-hidden="true">❧</div>
+              <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-4-12-5-18-4v28c6-1 13 0 18 4 5-4 12-5 18-4V8c-6-1-13 0-18 4zM24 12v28"/><path d="M11 17c3 0 6 .5 8 2M11 23c3 0 6 .5 8 2M29 19c2-1.5 5-2 8-2M29 25c2-1.5 5-2 8-2"/></svg>
               <h3>Read your way</h3>
               <p>Choose your language, type, and appearance for an inviting reading space.</p>
             </article>
             <article class="feature" data-reveal>
               <span class="feature-number">03</span>
-              <div class="feature-symbol" aria-hidden="true">✳</div>
+              <svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v36l-10-8-10 8z"/><path d="M24 14c-2-3-7-2-7 2 0 3 4 5 7 8 3-3 7-5 7-8 0-4-5-5-7-2z"/></svg>
               <h3>Keep what stays</h3>
               <p>Save favourite poems and come back when you need them.</p>
             </article>
@@ -82,10 +101,48 @@
         </div>
       </section>
 
+      <section class="poem-section section-pad" id="poem" aria-labelledby="poem-title">
+        <div class="shell poem-grid">
+          <div class="poem-copy" data-reveal>
+            <p class="eyebrow">A poem for now <span class="eyebrow-number">/ 02</span></p>
+            <h2 id="poem-title">Read it the way it was <em>written.</em></h2>
+            <p>Hindi in proper Devanagari type, English in its own voice. Every poem gets room to breathe.</p>
+            <button class="poem-next" type="button" data-poem-next>Read another <span aria-hidden="true">↻</span></button>
+          </div>
+          <figure class="poem-card" data-reveal aria-live="polite">
+            <span class="poem-pin" aria-hidden="true"></span>
+            <p class="poem-label" data-poem-label>Geet</p>
+            <blockquote class="poem-lines" data-poem-lines lang="hi">बाँधो न नाव इस ठाँव, बंधु!<br>पूछेगा सारा गाँव, बंधु!<br><br>यह घाट वही जिस पर हँसकर,<br>वह कभी नहाती थी धँसकर…</blockquote>
+            <figcaption class="poem-poet"><span class="poet-seal" data-poem-seal lang="hi">नि</span><span><strong data-poem-poet lang="hi">सूर्यकांत त्रिपाठी 'निराला'</strong><span data-poem-title>बाँधो न नाव</span></span></figcaption>
+            <svg class="poem-quill" viewBox="0 0 120 120" aria-hidden="true"><path d="M110 8C76 16 46 44 22 104c16-26 36-46 62-60M110 8c-10 22-26 40-46 54"/><path d="M22 104l-8 12"/></svg>
+          </figure>
+        </div>
+      </section>
+
+      <section class="poets-section section-pad" id="poets" aria-labelledby="poets-title">
+        <div class="shell">
+          <div class="section-heading poets-heading" data-reveal>
+            <p class="eyebrow">Voices across centuries <span class="eyebrow-number">/ 03</span></p>
+            <h2 id="poets-title">Poets you'll <em>meet.</em></h2>
+            <p>From the giants of Chhayavad to Bhojpuri folk voices and English classics, all in one place.</p>
+          </div>
+          <ul class="poet-list" data-reveal>
+            <li><span class="poet-seal" lang="hi">नि</span><span><strong lang="hi">सूर्यकांत त्रिपाठी 'निराला'</strong><small>Suryakant Tripathi 'Nirala' · 258 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">ब</span><span><strong lang="hi">हरिवंशराय बच्चन</strong><small>Harivansh Rai Bachchan · 562 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">दि</span><span><strong lang="hi">रामधारी सिंह 'दिनकर'</strong><small>Ramdhari Singh 'Dinkar' · 376 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">अ</span><span><strong lang="hi">अज्ञेय</strong><small>Agyeya · 1,094 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">पं</span><span><strong lang="hi">सुमित्रानंदन पंत</strong><small>Sumitranandan Pant · 432 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">के</span><span><strong lang="hi">केदारनाथ अग्रवाल</strong><small>Kedarnath Agrawal · 711 poems</small></span></li>
+            <li><span class="poet-seal" lang="hi">भि</span><span><strong lang="hi">भिखारी ठाकुर</strong><small>Bhikhari Thakur · Bhojpuri · 141 poems</small></span></li>
+            <li><span class="poet-seal poet-seal-en">E</span><span><strong>Emily Dickinson</strong><small>English · 446 poems</small></span></li>
+          </ul>
+        </div>
+      </section>
+
       <section class="app-section section-pad" id="inside-the-app" aria-labelledby="app-title">
         <div class="shell app-grid">
           <div class="app-copy" data-reveal>
-            <p class="eyebrow">Inside the app <span class="eyebrow-number">/ 02</span></p>
+            <p class="eyebrow">Inside the app <span class="eyebrow-number">/ 04</span></p>
             <h2 id="app-title">Made for the way poems make you <em>pause.</em></h2>
             <p class="app-lede">A beautiful reading space, with just enough to help you find your next favourite line.</p>
             <div class="screen-tabs" role="tablist" aria-label="App screen previews">
@@ -121,7 +178,10 @@
       <section class="quote-section" aria-label="A thought about poetry">
         <div class="shell quote-inner" data-reveal>
           <span class="quote-flourish" aria-hidden="true">❧</span>
-          <p>Some words are meant to be <em>lived in.</em></p>
+          <div>
+            <p>Some words are meant to be <em>lived in.</em></p>
+            <p class="quote-hindi" lang="hi">कुछ शब्द जीने के लिए होते हैं।</p>
+          </div>
           <span class="quote-flourish" aria-hidden="true">❧</span>
         </div>
       </section>
@@ -130,9 +190,9 @@
         <div class="shell closing-grid">
           <div class="closing-mark" aria-hidden="true"><img src="assets/poetree-icon.webp" width="360" height="360" alt="" loading="lazy"></div>
           <div class="closing-copy" data-reveal>
-            <p class="eyebrow">A new chapter <span class="eyebrow-number">/ 03</span></p>
+            <p class="eyebrow">A new chapter <span class="eyebrow-number">/ 05</span></p>
             <h2 id="closing-title">Your next favourite poem is <em>waiting.</em></h2>
-            <p>Poetree is now available on iPhone.</p>
+            <p>Poetree is available now on iPhone. Download it and carry 32,000+ poems in your pocket.</p>
             <a class="button button-download" href="https://apps.apple.com/in/app/poetree-poems-poetry/id6829420979">Download on the App Store <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -142,8 +202,13 @@
     <footer class="site-footer">
       <div class="shell footer-inner">
         <a class="brand footer-brand" href="#top" aria-label="Poetree, back to top"><img src="assets/poetree-icon.webp" width="32" height="32" alt=""><span>Poetree</span></a>
-        <p>Poems for every heart.</p>
-        <a href="privacy-policy/">Privacy policy</a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#poem">A poem</a>
+          <a href="#poets">Poets</a>
+          <a href="https://apps.apple.com/in/app/poetree-poems-poetry/id6829420979">App Store</a>
+          <a href="privacy-policy/">Privacy policy</a>
+        </nav>
+        <p>Poems for every heart · <span lang="hi">हर दिल के लिए कविता</span></p>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>
